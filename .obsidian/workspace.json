@@ -11,10 +11,14 @@
             "id": "25c58e1e7f431355",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Markdown/README.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
             }
           }
         ]
@@ -95,6 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "README.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -113,6 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "README.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -155,6 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "README.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -183,13 +190,16 @@
   },
   "active": "25c58e1e7f431355",
   "lastOpenFiles": [
+    "Pasted image 20261012123614.png",
+    "Pasted image 20261012124210.png",
+    "There.md",
     "setoN/weN setoN.md",
+    "Markdown/Here.md",
+    "Markdown/README.md",
     "Here.md",
     "Here",
     "README.md",
     "setoN",
-    "Pasted image 20261012123614.png",
-    "Pasted image 20261012124210.png",
     "****.md",
     "![[Pasted.md"
   ]
